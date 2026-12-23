@@ -20,7 +20,7 @@
 <div id="footer" class="footer" align="center">
   <div class="footer footer-custom col-sm-12"></div>
   <br /><br /><br /><br /><br /><br /><br />
-  Copyright 1999 - 2023
+  Copyright 1999 - 2027
   <br />
   <a href="https://casjay.pro" target="_blank">Casjays Developments</a> and <a href="https://jason.malaks.us"
     target="_blank">Jason M. Hempstead-Malak</a><br />
